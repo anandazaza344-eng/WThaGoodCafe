@@ -1,0 +1,5 @@
+{
+  "name": "WTheGoodCafe",
+  "description": "A cozy, cafe-themed web application featuring Firebase Authentication and an AI-powered Coffee Concierge using Gemini.",
+  "requestFramePermissions": []
+}
